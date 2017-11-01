@@ -21,7 +21,6 @@ A `accounts.json` has the following structure:
 You can work off the following template:
 ```json
 {
-    // Per index are maximum 11 accounts allowed. Begin a new index when a new account is required.
     "indexes": [
         {
             "accounts": [
@@ -65,8 +64,23 @@ You can work off the following template:
 
 Explanation of the keys:
 
-* `username` (String): Username of the Steam account (needs to own CS:GO and is not allowed to be banned in it!)
-* `password` (String): Password of the Steam account (needs to own CS:GO and is not allowed to be banned in it!)
-* `enabled` (Boolean, Optional): `true` or `false` depending on if the account should be enabled and usable by Titan 
-* `sentry` (Boolean, Optional): `true` or `false` depending on if the account has Steam Guard enabled
-* `secret` (String, Optional): If applicable, pass Steam Guard Secret (extracted from Steam Guard app) into that field
+* `username` (String): Username of the Steam account (needs to own CS:GO and is not allowed to be banned in it).
+* `password` (String): Password of the Steam account (needs to own CS:GO and is not allowed to be banned in it).
+* `enabled` (Boolean, Optional): `true` or `false` depending on if the account should be enabled and usable by Titan.
+* `sentry` (Boolean, Optional): `true` or `false` depending on if the account has Steam Guard enabled.
+* `secret` (String, Optional): If applicable, pass Steam Guard Secret (extracted from Steam Guard app) into that field.
+
+If you want to add more accounts to a index (when basing off the accounts.json provided above, just add another array element below:
+```json
+                ,
+                {
+                    "username": "username11",
+                    "password": "password11",
+                    "enabled": false, 
+                    "sentry": false, 
+                    "secret": "Shared Secret for SteamGuard"
+                }
+```
+(paste that below the last account if you want more!)
+
+If a error occurs while parsing your accounts.json, try to parse it thought a [Json Validator](https://jsonlint.com/) and look for errors.
