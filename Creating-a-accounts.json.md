@@ -1,4 +1,4 @@
-Creating a `accounts.json` file is required in order to use Titan. Many people are not familiar with the JSON specification and the rules. Before starting, I recommend reading the [JSON Quick Guide](https://www.tutorialspoint.com/json/json_quick_guide.htm) (only the specification - not how to implement it).
+~~Creating a `accounts.json` file is required in order to use Titan.~~ _This has been replaced by [DummyMode]()._ Many people are not familiar with the JSON specification and the rules. Before starting, I recommend reading the [JSON Quick Guide](https://www.tutorialspoint.com/json/json_quick_guide.htm) (only the specification - not how to implement it).
 
 After you feel ready, create a new file named `accounts.json` in the same directory as the `Titan.exe` file. 
 
