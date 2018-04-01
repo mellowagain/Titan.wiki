@@ -6,14 +6,14 @@ A `accounts.json` has the following structure:
 ```
 .
 |-- Index (Array element 0)
+|   | -- Account (Array element 0)
 |   | -- Account (Array element 1)
 |   | -- Account (Array element 2)
-|   | -- Account (Array element 3)
 |   ...
 |-- Index (Array element 1)
+|   | -- Account (Array element 0)
 |   | -- Account (Array element 1)
 |   | -- Account (Array element 2)
-|   | -- Account (Array element 3)
 |   ...
 ...
 ```
