@@ -21,4 +21,4 @@ Just restart Titan like this:
 ```bash
 $ mono Titan.exe --noblacklist
 ``` 
-On windows, remove the `mono` part in front of it.
+On Windows, remove the `mono` part in front of it.
