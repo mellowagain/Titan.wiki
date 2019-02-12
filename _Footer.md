@@ -1,1 +1,1 @@
-Titan is licensed under the MIT License - Copyright © 2017-2018 Marc3842h
+Titan is licensed under the MIT License - Copyright © 2017-2019 Marc3842h
